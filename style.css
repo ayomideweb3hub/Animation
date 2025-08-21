@@ -1,0 +1,234 @@
+* {
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+.sky img {
+    width: 100%;
+    height: 230px;
+}
+.house img {
+    width: 100%;
+    height: 250px;
+    transform: translate(0px,-230px);
+    position: relative;
+}
+.back {
+    background-color: #54EC54;
+    width: 100%;
+    height: 13px;
+    transform: translate(0px,-261px);
+}
+.pedes {
+    height: 100px;
+    transition: 10s;
+    animation: girl 10s linear 2s infinite;
+    position: absolute;
+    top: 130px;
+    
+}
+@keyframes girl {
+    from {
+        transform : translateX(0px);
+    }
+    to {
+        transform: translateX(1250px);
+    }
+
+}
+.road  {
+    width: 100%;
+    height: 110px;
+    transform: translateY(-261px);
+}
+.lane {
+    width: 100%;
+    height: 40px;
+    background-color: #313030;
+    transform: translateY(-266px);
+}
+.street {
+    height: 110px;
+    transform: translate(20px,-446px);
+}
+.one {
+     height: 160px;
+     transform: translate(70px,-430px);
+}
+.street-1 {
+    height: 110px;
+    transform: translate(10px,-446px);
+}
+.street-2 {
+    height: 110px;
+    transform: translate(440px,-446px);
+}
+.street-3 {
+    height: 110px;
+    transform: translate(410px,-446px);
+}
+.one-1 {
+    height: 160px;
+    transform: translate(400px,-430px);
+}
+.road1 {
+    width: 100%;
+    height: 139px;
+     transform: translateY(-431px);
+}
+.circle {
+    height: 150px;
+    transform: translate(250px, -950px);
+} 
+.bird-1 {
+    height: 100px;
+    transform: translate(650px, -1090px);
+}
+.aero {
+    width: 250px;
+    position: absolute;
+    top: 0px;
+    transition: 5s;
+    animation: aero 2s linear 1s infinite;
+
+}
+@keyframes aero {
+    from {
+        transform : translateX(955px);
+    }
+    to {
+        transform: translateX(-350px);
+    }
+
+}
+.heli {
+    width: 140px;
+    position:absolute;
+    top: 40px;
+    animation: heli 4s linear 1s infinite;
+}
+@keyframes heli {
+    from {
+        transform : translateX(1030px);
+    }
+    to {
+        transform: translateX(-350px);
+    }
+}
+.boy {
+    height: 100px;
+    animation: boy 10s linear 2s infinite;
+    position: absolute;
+    top: 140px;
+
+}
+@keyframes boy {
+    from {
+        transform : translateX(1070px);
+    }
+    to {
+        transform: translateX(-350px);
+    }
+}
+.bike {
+    height: 120px;
+    animation:  10s linear 2s infinite;
+    position: absolute;
+    top: 165px;
+    animation: bike 5s linear 1s infinite;
+
+}
+.yellow-car{
+    height: 130px;
+    animation:  10s linear 2s infinite;
+    position: absolute;
+    top: 210px;
+    animation: car 5s linear 1s infinite;
+}
+.van {
+    height: 120px;
+    position: absolute;
+    top: 260px;
+    animation: van 6s linear 1s infinite;
+}
+@keyframes bike {
+    from {
+        transform : translateX(1080px);
+    }
+    to {
+        transform: translateX(-350px);
+    }
+}
+@keyframes car {
+    from {
+        transform : translateX(1030px);
+    }
+    to {
+        transform: translateX(-350px);
+    }
+}
+@keyframes van {
+    from {
+        transform : translateX(1070px);
+    }
+    to {
+        transform: translateX(-350px);
+    }
+}
+.sport {
+    position: absolute;
+    top: 390px;
+    height: 55px;
+    animation: sport 2s linear 1s infinite;
+}
+.taxi {
+     position: absolute;
+    top: 410px;
+    height: 90px;
+     animation: car1 4s linear 1s infinite;
+
+}
+.yellow-van {
+    position: absolute;
+    top: 420px;
+    animation: yellow-van 5s linear 1s infinite;
+}
+.bicycle {
+    position: absolute;
+    top: 447px;
+    height: 90px;
+     animation: bicyle 5s linear 1s infinite;
+}
+@keyframes yellow-van {
+    from {
+        transform : translateX(0px);
+    }
+    to {
+        transform: translateX(1190px);
+    }
+}
+@keyframes car1 {
+    from {
+        transform : translateX(0px);
+    }
+    to {
+        transform: translateX(1190px);
+    }
+}
+@keyframes sport {
+    from {
+        transform : translateX(0px);
+    }
+    to {
+        transform: translateX(1190px);
+    }
+}
+@keyframes bicyle  {
+    from {
+        transform : translateX(0px);
+    }
+    to {
+        transform: translateX(1350px);
+    }
+}
